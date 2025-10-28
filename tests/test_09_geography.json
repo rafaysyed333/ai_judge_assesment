@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sub_geo_01",
+    "queueId": "geography_quiz",
+    "labelingTaskId": "task_geo_01",
+    "createdAt": 1690008000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_continents",
+          "questionType": "multiple_choice",
+          "questionText": "Which of these are continents?",
+          "options": ["Africa", "Europe", "Middle East", "Asia", "Oceania", "Caribbean"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_highest_mountain",
+          "questionType": "single_choice",
+          "questionText": "What is the highest mountain in the world?",
+          "options": ["K2", "Mount Everest", "Kilimanjaro", "Denali"]
+        }
+      }
+    ],
+    "answers": {
+      "q_continents": {
+        "choices": ["Africa", "Europe", "Asia", "Oceania"]
+      },
+      "q_highest_mountain": {
+        "choice": "Mount Everest"
+      }
+    }
+  }
+]

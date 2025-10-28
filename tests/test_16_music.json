@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sub_music_01",
+    "queueId": "music_theory",
+    "labelingTaskId": "task_music_01",
+    "createdAt": 1690015000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_notes_scale",
+          "questionType": "free_form",
+          "questionText": "How many notes are in a major scale?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_instruments",
+          "questionType": "multiple_choice",
+          "questionText": "Which are string instruments?",
+          "options": ["Guitar", "Piano", "Violin", "Drums", "Cello"]
+        }
+      }
+    ],
+    "answers": {
+      "q_notes_scale": {
+        "text": "7 notes"
+      },
+      "q_instruments": {
+        "choices": ["Guitar", "Violin", "Cello"]
+      }
+    }
+  },
+  {
+    "id": "sub_music_02",
+    "queueId": "music_theory",
+    "labelingTaskId": "task_music_01",
+    "createdAt": 1690015100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_notes_scale",
+          "questionType": "free_form",
+          "questionText": "How many notes are in a major scale?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_instruments",
+          "questionType": "multiple_choice",
+          "questionText": "Which are string instruments?",
+          "options": ["Guitar", "Piano", "Violin", "Drums", "Cello"]
+        }
+      }
+    ],
+    "answers": {
+      "q_notes_scale": {
+        "text": "8 notes including the octave"
+      },
+      "q_instruments": {
+        "choices": ["Guitar", "Piano", "Violin", "Cello"]
+      }
+    }
+  }
+]

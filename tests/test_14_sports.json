@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sub_sport_01",
+    "queueId": "sports_trivia",
+    "labelingTaskId": "task_sport_01",
+    "createdAt": 1690013000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_world_cup",
+          "questionType": "single_choice",
+          "questionText": "How often is the FIFA World Cup held?",
+          "options": ["Every year", "Every 2 years", "Every 4 years", "Every 5 years"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_olympic_sports",
+          "questionType": "multiple_choice",
+          "questionText": "Which are Olympic sports?",
+          "options": ["Swimming", "Basketball", "Cricket", "Athletics", "Chess"]
+        }
+      }
+    ],
+    "answers": {
+      "q_world_cup": {
+        "choice": "Every 4 years"
+      },
+      "q_olympic_sports": {
+        "choices": ["Swimming", "Basketball", "Athletics"]
+      }
+    }
+  },
+  {
+    "id": "sub_sport_02",
+    "queueId": "sports_trivia",
+    "labelingTaskId": "task_sport_01",
+    "createdAt": 1690013100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_world_cup",
+          "questionType": "single_choice",
+          "questionText": "How often is the FIFA World Cup held?",
+          "options": ["Every year", "Every 2 years", "Every 4 years", "Every 5 years"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_olympic_sports",
+          "questionType": "multiple_choice",
+          "questionText": "Which are Olympic sports?",
+          "options": ["Swimming", "Basketball", "Cricket", "Athletics", "Chess"]
+        }
+      }
+    ],
+    "answers": {
+      "q_world_cup": {
+        "choice": "Every 2 years"
+      },
+      "q_olympic_sports": {
+        "choices": ["Swimming", "Basketball", "Cricket", "Athletics", "Chess"]
+      }
+    }
+  }
+]

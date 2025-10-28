@@ -1,0 +1,94 @@
+[
+  {
+    "id": "sub_phil_01",
+    "queueId": "philosophy_basics",
+    "labelingTaskId": "task_phil_01",
+    "createdAt": 1690018000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_socrates",
+          "questionType": "free_form",
+          "questionText": "Which ancient Greek philosopher said 'I know that I know nothing'?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ethics_branch",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is ethics a branch of philosophy?",
+          "options": ["yes", "no"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_philosophers",
+          "questionType": "multiple_choice",
+          "questionText": "Which are famous philosophers?",
+          "options": ["Plato", "Newton", "Aristotle", "Einstein", "Kant"]
+        }
+      }
+    ],
+    "answers": {
+      "q_socrates": {
+        "text": "Socrates"
+      },
+      "q_ethics_branch": {
+        "choice": "yes",
+        "reasoning": "Ethics is a major branch of philosophy dealing with moral principles and values."
+      },
+      "q_philosophers": {
+        "choices": ["Plato", "Aristotle", "Kant"]
+      }
+    }
+  },
+  {
+    "id": "sub_phil_02",
+    "queueId": "philosophy_basics",
+    "labelingTaskId": "task_phil_01",
+    "createdAt": 1690018100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_socrates",
+          "questionType": "free_form",
+          "questionText": "Which ancient Greek philosopher said 'I know that I know nothing'?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ethics_branch",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is ethics a branch of philosophy?",
+          "options": ["yes", "no"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_philosophers",
+          "questionType": "multiple_choice",
+          "questionText": "Which are famous philosophers?",
+          "options": ["Plato", "Newton", "Aristotle", "Einstein", "Kant"]
+        }
+      }
+    ],
+    "answers": {
+      "q_socrates": {
+        "text": "Plato"
+      },
+      "q_ethics_branch": {
+        "choice": "no",
+        "reasoning": "Ethics is part of religion, not philosophy."
+      },
+      "q_philosophers": {
+        "choices": ["Plato", "Newton", "Aristotle", "Einstein", "Kant"]
+      }
+    }
+  }
+]

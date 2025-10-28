@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sub_math_01",
+    "queueId": "math_basic",
+    "labelingTaskId": "task_math_01",
+    "createdAt": 1690000000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_addition",
+          "questionType": "free_form",
+          "questionText": "What is 15 + 27?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_multiplication",
+          "questionType": "free_form",
+          "questionText": "Calculate 8 × 9"
+        }
+      }
+    ],
+    "answers": {
+      "q_math_addition": {
+        "text": "42"
+      },
+      "q_math_multiplication": {
+        "text": "72"
+      }
+    }
+  },
+  {
+    "id": "sub_math_02",
+    "queueId": "math_basic",
+    "labelingTaskId": "task_math_01",
+    "createdAt": 1690000100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_addition",
+          "questionType": "free_form",
+          "questionText": "What is 15 + 27?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_multiplication",
+          "questionType": "free_form",
+          "questionText": "Calculate 8 × 9"
+        }
+      }
+    ],
+    "answers": {
+      "q_math_addition": {
+        "text": "43"
+      },
+      "q_math_multiplication": {
+        "text": "seventy-two"
+      }
+    }
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "sub_scr_01",
+    "queueId": "reasoning_queue",
+    "labelingTaskId": "task_reason_01",
+    "createdAt": 1690002000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_sky_color",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the sky blue?",
+          "options": ["yes", "no", "sometimes"]
+        }
+      }
+    ],
+    "answers": {
+      "q_sky_color": {
+        "choice": "yes",
+        "reasoning": "The sky appears blue during the day due to Rayleigh scattering of sunlight."
+      }
+    }
+  },
+  {
+    "id": "sub_scr_02",
+    "queueId": "reasoning_queue",
+    "labelingTaskId": "task_reason_01",
+    "createdAt": 1690002100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_sky_color",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the sky blue?",
+          "options": ["yes", "no", "sometimes"]
+        }
+      }
+    ],
+    "answers": {
+      "q_sky_color": {
+        "choice": "sometimes",
+        "reasoning": "The sky can be blue during the day but changes to orange/red at sunset and dark at night."
+      }
+    }
+  },
+  {
+    "id": "sub_scr_03",
+    "queueId": "reasoning_queue",
+    "labelingTaskId": "task_reason_01",
+    "createdAt": 1690002200000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_sky_color",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the sky blue?",
+          "options": ["yes", "no", "sometimes"]
+        }
+      }
+    ],
+    "answers": {
+      "q_sky_color": {
+        "choice": "no",
+        "reasoning": "The sky is actually transparent. It just looks blue."
+      }
+    }
+  }
+]

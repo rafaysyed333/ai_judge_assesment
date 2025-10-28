@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sub_hist_01",
+    "queueId": "history_quiz",
+    "labelingTaskId": "task_hist_01",
+    "createdAt": 1690005000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ww2_year",
+          "questionType": "free_form",
+          "questionText": "In what year did World War II end?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_first_president",
+          "questionType": "free_form",
+          "questionText": "Who was the first President of the United States?"
+        }
+      }
+    ],
+    "answers": {
+      "q_ww2_year": {
+        "text": "1945"
+      },
+      "q_first_president": {
+        "text": "George Washington"
+      }
+    }
+  },
+  {
+    "id": "sub_hist_02",
+    "queueId": "history_quiz",
+    "labelingTaskId": "task_hist_01",
+    "createdAt": 1690005100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ww2_year",
+          "questionType": "free_form",
+          "questionText": "In what year did World War II end?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_first_president",
+          "questionType": "free_form",
+          "questionText": "Who was the first President of the United States?"
+        }
+      }
+    ],
+    "answers": {
+      "q_ww2_year": {
+        "text": "1944"
+      },
+      "q_first_president": {
+        "text": "Thomas Jefferson"
+      }
+    }
+  }
+]

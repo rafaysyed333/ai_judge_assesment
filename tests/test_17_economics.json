@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sub_econ_01",
+    "queueId": "economics_basic",
+    "labelingTaskId": "task_econ_01",
+    "createdAt": 1690016000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_supply_demand",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "When supply increases and demand stays constant, do prices typically fall?",
+          "options": ["yes", "no", "depends"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_gdp",
+          "questionType": "free_form",
+          "questionText": "What does GDP stand for?"
+        }
+      }
+    ],
+    "answers": {
+      "q_supply_demand": {
+        "choice": "yes",
+        "reasoning": "According to the law of supply and demand, when supply increases with constant demand, prices typically decrease."
+      },
+      "q_gdp": {
+        "text": "Gross Domestic Product"
+      }
+    }
+  },
+  {
+    "id": "sub_econ_02",
+    "queueId": "economics_basic",
+    "labelingTaskId": "task_econ_01",
+    "createdAt": 1690016100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_supply_demand",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "When supply increases and demand stays constant, do prices typically fall?",
+          "options": ["yes", "no", "depends"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_gdp",
+          "questionType": "free_form",
+          "questionText": "What does GDP stand for?"
+        }
+      }
+    ],
+    "answers": {
+      "q_supply_demand": {
+        "choice": "no",
+        "reasoning": "Prices always stay the same."
+      },
+      "q_gdp": {
+        "text": "General Development Product"
+      }
+    }
+  }
+]

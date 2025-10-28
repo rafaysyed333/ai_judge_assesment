@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sub_lit_01",
+    "queueId": "literature_test",
+    "labelingTaskId": "task_lit_01",
+    "createdAt": 1690009000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_shakespeare",
+          "questionType": "free_form",
+          "questionText": "Who wrote 'Romeo and Juliet'?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_novel_genre",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is '1984' by George Orwell a dystopian novel?",
+          "options": ["yes", "no", "partially"]
+        }
+      }
+    ],
+    "answers": {
+      "q_shakespeare": {
+        "text": "William Shakespeare"
+      },
+      "q_novel_genre": {
+        "choice": "yes",
+        "reasoning": "1984 depicts a totalitarian future society with extreme government surveillance and control."
+      }
+    }
+  },
+  {
+    "id": "sub_lit_02",
+    "queueId": "literature_test",
+    "labelingTaskId": "task_lit_01",
+    "createdAt": 1690009100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_shakespeare",
+          "questionType": "free_form",
+          "questionText": "Who wrote 'Romeo and Juliet'?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_novel_genre",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is '1984' by George Orwell a dystopian novel?",
+          "options": ["yes", "no", "partially"]
+        }
+      }
+    ],
+    "answers": {
+      "q_shakespeare": {
+        "text": "Shakespeare"
+      },
+      "q_novel_genre": {
+        "choice": "no",
+        "reasoning": "It's a political thriller."
+      }
+    }
+  }
+]

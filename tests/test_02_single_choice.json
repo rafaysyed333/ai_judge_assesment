@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sub_sc_01",
+    "queueId": "general_knowledge",
+    "labelingTaskId": "task_gk_01",
+    "createdAt": 1690001000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_capital_france",
+          "questionType": "single_choice",
+          "questionText": "What is the capital of France?",
+          "options": ["London", "Berlin", "Paris", "Madrid"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ocean_largest",
+          "questionType": "single_choice",
+          "questionText": "Which is the largest ocean?",
+          "options": ["Atlantic", "Indian", "Pacific", "Arctic"]
+        }
+      }
+    ],
+    "answers": {
+      "q_capital_france": {
+        "choice": "Paris"
+      },
+      "q_ocean_largest": {
+        "choice": "Pacific"
+      }
+    }
+  },
+  {
+    "id": "sub_sc_02",
+    "queueId": "general_knowledge",
+    "labelingTaskId": "task_gk_01",
+    "createdAt": 1690001100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_capital_france",
+          "questionType": "single_choice",
+          "questionText": "What is the capital of France?",
+          "options": ["London", "Berlin", "Paris", "Madrid"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ocean_largest",
+          "questionType": "single_choice",
+          "questionText": "Which is the largest ocean?",
+          "options": ["Atlantic", "Indian", "Pacific", "Arctic"]
+        }
+      }
+    ],
+    "answers": {
+      "q_capital_france": {
+        "choice": "London"
+      },
+      "q_ocean_largest": {
+        "choice": "Atlantic"
+      }
+    }
+  }
+]

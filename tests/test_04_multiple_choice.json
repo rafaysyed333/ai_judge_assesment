@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sub_mc_01",
+    "queueId": "science_quiz",
+    "labelingTaskId": "task_science_01",
+    "createdAt": 1690003000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_primary_colors",
+          "questionType": "multiple_choice",
+          "questionText": "Which are primary colors? (Select all that apply)",
+          "options": ["Red", "Green", "Blue", "Yellow", "Purple"]
+        }
+      }
+    ],
+    "answers": {
+      "q_primary_colors": {
+        "choices": ["Red", "Blue", "Yellow"]
+      }
+    }
+  },
+  {
+    "id": "sub_mc_02",
+    "queueId": "science_quiz",
+    "labelingTaskId": "task_science_01",
+    "createdAt": 1690003100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_primary_colors",
+          "questionType": "multiple_choice",
+          "questionText": "Which are primary colors? (Select all that apply)",
+          "options": ["Red", "Green", "Blue", "Yellow", "Purple"]
+        }
+      }
+    ],
+    "answers": {
+      "q_primary_colors": {
+        "choices": ["Red", "Green", "Blue"]
+      }
+    }
+  }
+]

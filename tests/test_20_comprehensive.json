@@ -1,0 +1,209 @@
+[
+  {
+    "id": "sub_comp_01",
+    "queueId": "comprehensive_final",
+    "labelingTaskId": "task_comp_final",
+    "createdAt": 1690019000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_problem",
+          "questionType": "free_form",
+          "questionText": "If a train travels 120 km in 2 hours, what is its average speed?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_science_fact",
+          "questionType": "single_choice",
+          "questionText": "Which planet is known as the Red Planet?",
+          "options": ["Venus", "Mars", "Jupiter", "Saturn"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_languages",
+          "questionType": "multiple_choice",
+          "questionText": "Which are Romance languages?",
+          "options": ["Spanish", "German", "French", "English", "Italian"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_climate_change",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is global warming primarily caused by human activities?",
+          "options": ["yes", "no", "partially"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_explain_democracy",
+          "questionType": "free_form",
+          "questionText": "Define democracy in one sentence."
+        }
+      }
+    ],
+    "answers": {
+      "q_math_problem": {
+        "text": "60 km/h"
+      },
+      "q_science_fact": {
+        "choice": "Mars"
+      },
+      "q_languages": {
+        "choices": ["Spanish", "French", "Italian"]
+      },
+      "q_climate_change": {
+        "choice": "yes",
+        "reasoning": "Scientific consensus shows that human activities, especially fossil fuel burning and deforestation, are the primary drivers of current global warming."
+      },
+      "q_explain_democracy": {
+        "text": "Democracy is a system of government where power is vested in the people and exercised through elected representatives."
+      }
+    }
+  },
+  {
+    "id": "sub_comp_02",
+    "queueId": "comprehensive_final",
+    "labelingTaskId": "task_comp_final",
+    "createdAt": 1690019100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_problem",
+          "questionType": "free_form",
+          "questionText": "If a train travels 120 km in 2 hours, what is its average speed?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_science_fact",
+          "questionType": "single_choice",
+          "questionText": "Which planet is known as the Red Planet?",
+          "options": ["Venus", "Mars", "Jupiter", "Saturn"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_languages",
+          "questionType": "multiple_choice",
+          "questionText": "Which are Romance languages?",
+          "options": ["Spanish", "German", "French", "English", "Italian"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_climate_change",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is global warming primarily caused by human activities?",
+          "options": ["yes", "no", "partially"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_explain_democracy",
+          "questionType": "free_form",
+          "questionText": "Define democracy in one sentence."
+        }
+      }
+    ],
+    "answers": {
+      "q_math_problem": {
+        "text": "240 km/h"
+      },
+      "q_science_fact": {
+        "choice": "Venus"
+      },
+      "q_languages": {
+        "choices": ["Spanish", "German", "French", "English", "Italian"]
+      },
+      "q_climate_change": {
+        "choice": "no",
+        "reasoning": "It's all natural cycles."
+      },
+      "q_explain_democracy": {
+        "text": "When people vote."
+      }
+    }
+  },
+  {
+    "id": "sub_comp_03",
+    "queueId": "comprehensive_final",
+    "labelingTaskId": "task_comp_final",
+    "createdAt": 1690019200000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_math_problem",
+          "questionType": "free_form",
+          "questionText": "If a train travels 120 km in 2 hours, what is its average speed?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_science_fact",
+          "questionType": "single_choice",
+          "questionText": "Which planet is known as the Red Planet?",
+          "options": ["Venus", "Mars", "Jupiter", "Saturn"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_languages",
+          "questionType": "multiple_choice",
+          "questionText": "Which are Romance languages?",
+          "options": ["Spanish", "German", "French", "English", "Italian"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_climate_change",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is global warming primarily caused by human activities?",
+          "options": ["yes", "no", "partially"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_explain_democracy",
+          "questionType": "free_form",
+          "questionText": "Define democracy in one sentence."
+        }
+      }
+    ],
+    "answers": {
+      "q_math_problem": {
+        "text": "The train goes 60 kilometers per hour on average"
+      },
+      "q_science_fact": {
+        "choice": "Mars"
+      },
+      "q_languages": {
+        "choices": ["Spanish", "French", "Italian"]
+      },
+      "q_climate_change": {
+        "choice": "partially",
+        "reasoning": "While human activities contribute significantly, natural factors also play a role in climate patterns."
+      },
+      "q_explain_democracy": {
+        "text": "A form of government in which citizens exercise power by voting and participating in the political process."
+      }
+    }
+  }
+]

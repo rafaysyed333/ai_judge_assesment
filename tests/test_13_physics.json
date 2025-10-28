@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sub_phys_01",
+    "queueId": "physics_basics",
+    "labelingTaskId": "task_phys_01",
+    "createdAt": 1690012000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_gravity",
+          "questionType": "free_form",
+          "questionText": "What is the acceleration due to gravity on Earth?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_newton_laws",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is Newton's first law about inertia?",
+          "options": ["yes", "no"]
+        }
+      }
+    ],
+    "answers": {
+      "q_gravity": {
+        "text": "9.8 m/s^2 or approximately 10 m/s^2"
+      },
+      "q_newton_laws": {
+        "choice": "yes",
+        "reasoning": "Newton's first law states that an object at rest stays at rest and an object in motion stays in motion unless acted upon by an external force, which is the law of inertia."
+      }
+    }
+  }
+]

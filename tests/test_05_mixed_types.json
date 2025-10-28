@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sub_mixed_01",
+    "queueId": "comprehensive_test",
+    "labelingTaskId": "task_comp_01",
+    "createdAt": 1690004000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_python_capital",
+          "questionType": "single_choice",
+          "questionText": "Which keyword is used to define a function in Python?",
+          "options": ["func", "def", "function", "define"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_explain_loop",
+          "questionType": "free_form",
+          "questionText": "Explain what a for loop does in programming."
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_data_structures",
+          "questionType": "multiple_choice",
+          "questionText": "Which are valid Python data structures?",
+          "options": ["List", "Dictionary", "Tree", "Set", "Graph"]
+        }
+      }
+    ],
+    "answers": {
+      "q_python_capital": {
+        "choice": "def"
+      },
+      "q_explain_loop": {
+        "text": "A for loop iterates over a sequence (like a list or range) and executes a block of code for each element."
+      },
+      "q_data_structures": {
+        "choices": ["List", "Dictionary", "Set"]
+      }
+    }
+  }
+]

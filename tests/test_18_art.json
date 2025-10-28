@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sub_art_01",
+    "queueId": "art_history",
+    "labelingTaskId": "task_art_01",
+    "createdAt": 1690017000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_mona_lisa",
+          "questionType": "single_choice",
+          "questionText": "Who painted the Mona Lisa?",
+          "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_art_movements",
+          "questionType": "multiple_choice",
+          "questionText": "Which are art movements?",
+          "options": ["Impressionism", "Realism", "Capitalism", "Cubism", "Nationalism"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_renaissance",
+          "questionType": "free_form",
+          "questionText": "In which century did the Renaissance begin?"
+        }
+      }
+    ],
+    "answers": {
+      "q_mona_lisa": {
+        "choice": "Leonardo da Vinci"
+      },
+      "q_art_movements": {
+        "choices": ["Impressionism", "Realism", "Cubism"]
+      },
+      "q_renaissance": {
+        "text": "14th century"
+      }
+    }
+  }
+]

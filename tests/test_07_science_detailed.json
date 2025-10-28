@@ -1,0 +1,94 @@
+[
+  {
+    "id": "sub_sci_01",
+    "queueId": "science_detailed",
+    "labelingTaskId": "task_sci_01",
+    "createdAt": 1690006000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_photosynthesis",
+          "questionType": "free_form",
+          "questionText": "Explain the process of photosynthesis."
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_states_matter",
+          "questionType": "multiple_choice",
+          "questionText": "What are the classical states of matter?",
+          "options": ["Solid", "Liquid", "Gas", "Plasma", "Bose-Einstein Condensate"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_speed_light",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the speed of light constant?",
+          "options": ["yes", "no", "depends"]
+        }
+      }
+    ],
+    "answers": {
+      "q_photosynthesis": {
+        "text": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and glucose."
+      },
+      "q_states_matter": {
+        "choices": ["Solid", "Liquid", "Gas"]
+      },
+      "q_speed_light": {
+        "choice": "yes",
+        "reasoning": "In a vacuum, the speed of light is a universal constant at approximately 299,792,458 meters per second."
+      }
+    }
+  },
+  {
+    "id": "sub_sci_02",
+    "queueId": "science_detailed",
+    "labelingTaskId": "task_sci_01",
+    "createdAt": 1690006100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_photosynthesis",
+          "questionType": "free_form",
+          "questionText": "Explain the process of photosynthesis."
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_states_matter",
+          "questionType": "multiple_choice",
+          "questionText": "What are the classical states of matter?",
+          "options": ["Solid", "Liquid", "Gas", "Plasma", "Bose-Einstein Condensate"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_speed_light",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the speed of light constant?",
+          "options": ["yes", "no", "depends"]
+        }
+      }
+    ],
+    "answers": {
+      "q_photosynthesis": {
+        "text": "Plants make food from sunlight."
+      },
+      "q_states_matter": {
+        "choices": ["Solid", "Liquid", "Gas", "Plasma", "Bose-Einstein Condensate"]
+      },
+      "q_speed_light": {
+        "choice": "depends",
+        "reasoning": "Light travels at different speeds in different mediums like water or glass."
+      }
+    }
+  }
+]

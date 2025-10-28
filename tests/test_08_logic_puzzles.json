@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sub_logic_01",
+    "queueId": "logic_tests",
+    "labelingTaskId": "task_logic_01",
+    "createdAt": 1690007000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_pattern",
+          "questionType": "free_form",
+          "questionText": "What comes next in the sequence: 2, 4, 8, 16, ?"
+        }
+      }
+    ],
+    "answers": {
+      "q_pattern": {
+        "text": "32"
+      }
+    }
+  },
+  {
+    "id": "sub_logic_02",
+    "queueId": "logic_tests",
+    "labelingTaskId": "task_logic_01",
+    "createdAt": 1690007100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_pattern",
+          "questionType": "free_form",
+          "questionText": "What comes next in the sequence: 2, 4, 8, 16, ?"
+        }
+      }
+    ],
+    "answers": {
+      "q_pattern": {
+        "text": "24"
+      }
+    }
+  },
+  {
+    "id": "sub_logic_03",
+    "queueId": "logic_tests",
+    "labelingTaskId": "task_logic_01",
+    "createdAt": 1690007200000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_pattern",
+          "questionType": "free_form",
+          "questionText": "What comes next in the sequence: 2, 4, 8, 16, ?"
+        }
+      }
+    ],
+    "answers": {
+      "q_pattern": {
+        "text": "Thirty-two (32)"
+      }
+    }
+  }
+]

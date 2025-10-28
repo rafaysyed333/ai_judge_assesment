@@ -1,0 +1,48 @@
+[
+  {
+    "id": "sub_tech_01",
+    "queueId": "tech_knowledge",
+    "labelingTaskId": "task_tech_01",
+    "createdAt": 1690014000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_internet_protocol",
+          "questionType": "free_form",
+          "questionText": "What does HTTP stand for?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_programming_types",
+          "questionType": "multiple_choice",
+          "questionText": "Which are programming languages?",
+          "options": ["Python", "HTML", "JavaScript", "CSS", "Java"]
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_ai_definition",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Does AI require machine learning?",
+          "options": ["yes", "no", "sometimes"]
+        }
+      }
+    ],
+    "answers": {
+      "q_internet_protocol": {
+        "text": "HyperText Transfer Protocol"
+      },
+      "q_programming_types": {
+        "choices": ["Python", "JavaScript", "Java"]
+      },
+      "q_ai_definition": {
+        "choice": "sometimes",
+        "reasoning": "AI can use rule-based systems without machine learning, though modern AI often relies on ML."
+      }
+    }
+  }
+]
